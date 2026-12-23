@@ -416,10 +416,7 @@ def people_run_through(team_id, people_list, limit=None):
         except Exception as e:
             print(f"ERROR: {person}: {e}")
             pass
-        
-        
-        
-
+         
 
 def wiki_search(person, biography):
     data = {}
