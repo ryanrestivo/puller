@@ -61,7 +61,6 @@ def person_data(team_id, person):
   data2 = dataRequestsGet(team_id, quote_table, pipeline, "aggregate")
   return data2
 
-
 def author_other_title_finder(team_id):
     pipeline = [
     {

@@ -153,7 +153,6 @@ def extract_person_data(data, person_name):
   result = data[mask]
   return result
 
-
 def extract_quote(text, attribution_verbs):
     quotes = []
     balanced = re.findall(r'[“"](.*?)[”"]', text, flags=re.DOTALL)

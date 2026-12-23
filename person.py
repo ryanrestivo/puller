@@ -64,7 +64,6 @@ def shot_taker(data):
         r.close()
     return return_data
 
-
 def people_reader(person):
   comparison_readout = shot_taker({'training': f'You are evaluating a string to determine the likelihood of it being a person or not. You are receiving a string determined by an NLP that it might be a person and providing conclusion to it.',
                   'rule': f'All you need to do is return boolean True or False. If the text string is likely to be a person return True, if they are not return False. ONLY RETURN THE BOOLEAN TRUE or FALSE. ',

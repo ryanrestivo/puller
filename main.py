@@ -83,8 +83,6 @@ def data_process(data, end_story_id):
                 return False
     return True
 
-
-
 def paginate_feed(initial_url):
     url = initial_url
     cms_name = os.getenv('CMS_NAME')
